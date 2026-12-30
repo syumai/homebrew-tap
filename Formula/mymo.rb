@@ -1,8 +1,8 @@
 class Mymo < Formula
   desc "Local Markdown viewer powered by k1LoW/mo and MyGo"
   homepage "https://syumai.github.io/mymo/"
-  url "https://github.com/syumai/mymo/releases/download/v0.1.1/mymo-0.1.1-go.tar.gz"
-  sha256 "8ce0f97e26494324edfa933564a9c100ab11209ce7cd4d0574f994b73c09c17e"
+  url "https://github.com/syumai/mymo/releases/download/v0.1.2/mymo-0.1.2-go.tar.gz"
+  sha256 "2de6958abe319d1ca7cb73e72d6cac64645e210f8380b35043f65468d97437ae"
   license "MIT"
 
   depends_on "go" => :build
